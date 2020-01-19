@@ -22,4 +22,4 @@ Joe az űrlény, akit az 51-es körzetből szöktettek meg. A rendszer egy űrl�
 - tilt switch module
 - 8x8 led matrix
 
-[Fejlesztői dokumentáció](Fejlesztői dokumentáció)
+[Fejlesztői dokumentáció](https://github.com/bricsi0000000000000/joe/wiki/Fejleszt%C5%91i-dokument%C3%A1ci%C3%B3)
