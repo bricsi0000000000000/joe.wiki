@@ -11,7 +11,7 @@
 
 ### website
 
-**frontend**
+[**frontend**](https://github.com/bricsi0000000000000/joe/wiki/frontend)
 
 - index.html
 - style.css
