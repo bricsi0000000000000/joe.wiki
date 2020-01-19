@@ -21,3 +21,5 @@ Joe az űrlény, akit az 51-es körzetből szöktettek meg. A rendszer egy űrl�
 - passive buzzer
 - tilt switch module
 - 8x8 led matrix
+
+[Fejlesztői dokumentáció](Fejlesztői dokumentáció)
