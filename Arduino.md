@@ -1,5 +1,3 @@
-## Arduino UNO
-
 ### buzzer.ino
 
 Ez a fájl kezeli a passive buzzert.
