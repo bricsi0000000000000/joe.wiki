@@ -1,4 +1,4 @@
-| --- |  név | költség | mennyi éhséget visz fel | mennyi kedvet visz fel |
+|  |  név | költség | mennyi éhséget visz fel | mennyi kedvet visz fel |
 | --- | --- | --- | --- | --- |
 | ![kep](http://richard.bolya.eu/images/joe/croasan.png) | croissant | 8$ | 60 | 25 |
 | ![kep](http://richard.bolya.eu/images/joe/pizza.png) | pizza | 4$ | 190 | 150 |
