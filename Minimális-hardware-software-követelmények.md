@@ -1,0 +1,2 @@
+- Egy számítógép amin elfut a Thonny nevű program
+- Egy webböngésző
